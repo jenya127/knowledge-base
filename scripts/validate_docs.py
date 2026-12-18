@@ -2,7 +2,7 @@
 import sys, re
 from pathlib import Path
 
-REQUIRED_FIELDS = ["project", "client", "status", "expert", "created"]
+REQUIRED_FIELDS = ["project", "client", "topic", "author", "status", "created", "updated"]
 PROJECTS_DIR = Path("projects")
 ALLOWED_STATUS = {"Черновик", "В ревью", "Готово"}
 
