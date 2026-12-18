@@ -11,10 +11,14 @@
             "id": "ccaebc4ae56c5073",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "dashboard.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "Новая вкладка"
+              "title": "dashboard"
             }
           }
         ]
@@ -184,10 +188,21 @@
   },
   "active": "ccaebc4ae56c5073",
   "lastOpenFiles": [
+    "projects/api-401-fix/expertise.md.md",
+    "projects/ci-cd-setup/expertise.md.md",
+    "projects/crm-migration/expertise.md.md",
+    "templates/expertise-template.md",
+    "projects/crm-migration/expertise.md",
+    "projects/ci-cd-setup/expertise.md",
+    "projects/api-401-fix/expertise.md",
+    "projects/api-401-fix",
+    "projects/ci-cd-setup",
+    "projects/crm-migration",
+    "docs/task-analysis-answer.md",
+    "docs",
     "dashboard.md",
     "Без названия.md",
     "аыволджаыв.md",
-    "projects/_example-project/expertise.md",
-    "templates/expertise-template.md"
+    "projects/_example-project/expertise.md"
   ]
 }
